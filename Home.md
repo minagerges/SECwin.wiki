@@ -21,3 +21,5 @@ SECwin is a UI application, below commands are for advanced usage.
 				 	 NB. On first launch SEC will be downloaded.
 
 	/uninstall		 	 Uninstalls SECwin service, not recommended if MSI package was installed.
+
+**NB: If install fails with exception requesting to visit ([This](http://go.microsoft.com/fwlink/?LinkId=155569)) microsoft article, right click SECwin.exe file and click "Unblock" then run installation.
